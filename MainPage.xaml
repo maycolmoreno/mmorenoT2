@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="mmorenoT2.MainPage"
+             Title="Sistema de Calificaciones UISRAEL">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+
+            <!-- Título -->
+            <Label Text="🎓 Sistema de Calificaciones UISRAEL"
+                   FontSize="20" FontAttributes="Bold"
+                   HorizontalOptions="Center" TextColor="#1a237e" />
+
+            <!-- Estudiante -->
+            <Label Text="Estudiante:" FontAttributes="Bold" />
+            <Picker x:Name="PickerEstudiante" Title="-- Seleccione un estudiante --">
+                <Picker.Items>
+                    <x:String>Ana García</x:String>
+                    <x:String>Carlos López</x:String>
+                    <x:String>María Torres</x:String>
+                    <x:String>Juan Pérez</x:String>
+                    <x:String>Sofía Ramírez</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <!-- Separador Parcial 1 -->
+            <BoxView HeightRequest="1" Color="#1a237e" Margin="0,8,0,4"/>
+            <Label Text="— PRIMER PARCIAL —" FontAttributes="Bold" TextColor="#1a237e" HorizontalOptions="Center"/>
+
+            <Label Text="Nota Seguimiento 1  (0 - 10)  × 0.3:" />
+            <Entry x:Name="EntryNS1" Placeholder="Ej: 8.5" Keyboard="Numeric" />
+
+            <Label Text="Examen 1  (0 - 10)  × 0.2:" />
+            <Entry x:Name="EntryEx1" Placeholder="Ej: 7.0" Keyboard="Numeric" />
+
+            <Label x:Name="LblParcial1" Text="Nota Parcial 1: —" FontAttributes="Bold" TextColor="#283593"/>
+
+            <!-- Separador Parcial 2 -->
+            <BoxView HeightRequest="1" Color="#1a237e" Margin="0,8,0,4"/>
+            <Label Text="— SEGUNDO PARCIAL —" FontAttributes="Bold" TextColor="#1a237e" HorizontalOptions="Center"/>
+
+            <Label Text="Nota Seguimiento 2  (0 - 10)  × 0.3:" />
+            <Entry x:Name="EntryNS2" Placeholder="Ej: 9.0" Keyboard="Numeric" />
+
+            <Label Text="Examen 2  (0 - 10)  × 0.2:" />
+            <Entry x:Name="EntryEx2" Placeholder="Ej: 6.5" Keyboard="Numeric" />
+
+            <Label x:Name="LblParcial2" Text="Nota Parcial 2: —" FontAttributes="Bold" TextColor="#283593"/>
+
+            <!-- Separador Final -->
+            <BoxView HeightRequest="1" Color="#1a237e" Margin="0,8,0,4"/>
+
+            <Label x:Name="LblFinal" Text="Nota Final: —" FontSize="16" FontAttributes="Bold" TextColor="#b71c1c"/>
+
+            <!-- Fecha -->
+            <Label Text="Fecha:" FontAttributes="Bold"/>
+            <DatePicker x:Name="DatePickerFecha" Format="dd/MM/yyyy" />
+
+            <!-- Botones -->
+            <Button Text="Calcular Notas"
+                    Clicked="OnCalcularClicked"
+                    BackgroundColor="#1a237e" TextColor="White"
+                    CornerRadius="8" Margin="0,10,0,0"/>
+
+            <Button Text="Limpiar"
+                    Clicked="OnLimpiarClicked"
+                    BackgroundColor="#546e7a" TextColor="White"
+                    CornerRadius="8"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
