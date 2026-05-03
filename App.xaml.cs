@@ -10,8 +10,8 @@ namespace mmorenoT2
 		}
 
 		protected override Window CreateWindow(IActivationState? activationState)
-		{
-			return new Window(new Views.vNotas());
-		}
+			{
+				return new Window(new NavigationPage(new Views.vLogin()));
+			}
 	}
 }

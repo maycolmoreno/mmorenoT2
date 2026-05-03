@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="mmorenoT2.Views.vLogin"
+             Title="Iniciar Sesion">
+
+    <VerticalStackLayout Spacing="15" Padding="25" VerticalOptions="Center">
+
+        <Label Style="{StaticResource EstiloLabel}"
+               Text="Acceso al sistema"
+               VerticalOptions="Center"
+               HorizontalOptions="Center"
+               FontSize="24"/>
+
+        <Image Source="dotnet_bot.png" WidthRequest="180"/>
+
+        <Grid RowSpacing="10" ColumnSpacing="10">
+            <Grid.RowDefinitions>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+
+            <Label Text="USUARIO"
+                   Style="{StaticResource EstiloLabel}"
+                   HorizontalOptions="Start"
+                   VerticalOptions="Center"
+                   FontSize="18"
+                   Grid.Row="0" Grid.Column="0"/>
+            <Entry x:Name="txtUsuario"
+                   Placeholder="Ingresa el usuario"
+                   Grid.Row="0" Grid.Column="1"/>
+
+            <Label Text="CONTRASENA"
+                   HorizontalOptions="Start"
+                   VerticalOptions="Center"
+                   FontSize="18"
+                   Grid.Row="1" Grid.Column="0"/>
+            <Entry x:Name="txtContrasena"
+                   Placeholder="Ingresa la contrasena"
+                   IsPassword="True"
+                   Grid.Row="1" Grid.Column="1"/>
+
+            <Button x:Name="btnIniciar"
+                    Style="{StaticResource GlobalBoton}"
+                    Text="Iniciar Sesion"
+                    Clicked="btnIniciar_Clicked"
+                    Grid.Row="2" Grid.Column="0"/>
+            <Button x:Name="btnRegistro"
+                    Style="{StaticResource GlobalBoton}"
+                    Text="Registrarse"
+                    Clicked="btnRegistro_Clicked"
+                    Grid.Row="2" Grid.Column="1"/>
+        </Grid>
+
+    </VerticalStackLayout>
+
+</ContentPage>
